@@ -42,7 +42,7 @@ goog.module('instrument.code');
 let report = new Map();
 
   /**
-   * The instrumentCode function which is the instrumentation functon that will
+   * The instrumentCode function which is the instrumentation function that will
    * be called during program execution. It gathers all the data in the
    * report variable defined above.
    */
