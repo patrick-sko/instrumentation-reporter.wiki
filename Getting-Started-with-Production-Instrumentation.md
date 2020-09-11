@@ -106,7 +106,7 @@ This feature uses intermediary language instrumentation, where it modifies the A
 Each instrumentation point also has encoded information about what it represents. Presently, the types are: <br>
 `FUNCTION` - This instrumentation point is added to the first line of a function call. <br>
 `BRANCH` - This instrumentation point is added to the first line of an if statement, switch case, loop structure, binary operator (||, &&), ternary operator and coalesce. <br>
-`DEFAULT_BRANCH` - This instrumentation point is added to the default case of a branch condition (`else` statement, `default` case). This type is unique as it has several edge cases. If it is an 'else' statement being instrumented, then the location will relate to the else-if statement immediately prior. Also, if a default branch is not presented, production instrumentation will add one. This will help determine if a branch condition is actually needed. <br>
+`BRANCH_DEFAULT` - This instrumentation point is added to the default case of a branch condition (`else` statement, `default` case). This type is unique as it has several edge cases. If it is an 'else' statement being instrumented, then the location will relate to the else-if(or if) statement immediately prior. Also, if a default branch is not presented, production instrumentation will add one. This will help determine if a branch condition is actually needed. <br>
 
 For more information about the implementation details of instrumentation, please see this doc: https://docs.google.com/document/d/1rsbzzZjz513Qaio7nZT3jLgSxZrJ58dL1carrS8cPbk/edit
 
